@@ -1,0 +1,301 @@
+ticket_id,date,canal,pays,texte,numero_commande,categorie_vraie
+T-0001,2026-10-01,telephone,FR,Le client rappelle : Pouvez-vous me donner le numéro de suivi du transporteur ? À rappeler.,,suivi_livraison
+T-0002,2026-10-01,chat,BE,"La livraison a 2 semaines de retard, que se passe-t-il ? Sinon, je demanderai un remboursement. N° FE-2026-97404.",FE-2026-97404,suivi_livraison
+T-0003,2026-10-01,telephone,FR,Appel client : Quel type de pose conseillez-vous pour une baie vitrée : applique ou tunnel ? Attend un e-mail.,,question_technique_produit
+T-0004,2026-10-01,email,FR,"Bonjour, Le double vitrage est fêlé dans un angle, il faut un remplacement. Le transporteur a été très aimable. N° FE-2026-25919. Cordialement",FE-2026-25919,colis_endommage
+T-0005,2026-10-01,chat,FR,"Bonjour Le retour a été enlevé à Charleroi, quand serai-je remboursé ? Mon numéro de commande est FE-2026-40737. c'est urgent",FE-2026-40737,retour_remboursement
+T-0006,2026-10-01,telephone,BE,"Le client rappelle : Je veux passer ma commande en gris anthracite, est-ce trop tard ? N° FE 2026 69517. À rappeler.",FE-2026-69517,modification_commande
+T-0007,2026-10-01,email,FR,"Madame, Monsieur, J'ai été débité deux fois pour la même fenêtre PVC. Je peux envoyer des photos. Mon numéro de commande est FE-2026-36588. Cordialement",FE-2026-36588,facture_paiement
+T-0008,2026-10-01,email,BE,"Bonjour à toute l'équipe, Il y a une erreur de TVA sur la facture. N° FE-2026-43679. Merci d'avance",FE-2026-43679,facture_paiement
+T-0009,2026-10-02,chat,BE,Faut-il du PVC ou de l'aluminium pour une bonne isolation ? N° FE-2026-24869. svp,FE-2026-24869,question_technique_produit
+T-0010,2026-10-02,email,FR,"Bonjour à toute l'équipe, J'ai une fenêtre en aluminium en trop, est-ce que vous la reprenez ? Commande FE-2026-24230. C'est urgent, merci.",FE-2026-24230,retour_remboursement
+T-0011,2026-10-02,email,FR,"Madame, Monsieur, Mon paiement par carte a été refusé, que faire ? Je peux envoyer des photos. Commande FE 2026 50957. Merci d'avance",FE-2026-50957,facture_paiement
+T-0012,2026-10-03,email,FR,"Bonjour à toute l'équipe, Quel type de pose conseillez-vous pour une fenêtre PVC : applique ou tunnel ? Au passage, la facture est bien arrivée. Mon numéro de commande est FE-2026-87849. Merci d'avance",FE-2026-87849,question_technique_produit
+T-0013,2026-10-03,email,FR,"Madame, Monsieur, La palette est tombée du camion, le cadre PVC est endommagé. Les dimensions sont 80 x 115 cm. Commande FE 2026 42053. C'est urgent, merci.",FE-2026-42053,colis_endommage
+T-0014,2026-10-03,telephone,FR,"Note d'appel : Ma porte d'entrée est arrivée avec le cadre PVC fissuré, j'ai mis une réserve sur le bon de livraison. Réf. FE-2026-68428.",FE-2026-68428,colis_endommage
+T-0015,2026-10-03,email,BE,"Madame, Monsieur, La fenêtre oscillo-battante ne correspond pas à mes attentes, je veux la rendre. Le transporteur a été très aimable. N° fe-2026-16086. Cordialement",FE-2026-16086,retour_remboursement
+T-0016,2026-10-03,email,FR,"Madame, Monsieur, Je me suis trompé dans les dimensions, il faut 120 x 115 cm. Mon numéro de commande est FE-2026-22943. C'est urgent, merci.",FE-2026-22943,modification_commande
+T-0017,2026-10-03,chat,FR,Bonjour J'ai payé par virement mais la commande est toujours en attente de paiement. C'est une fenêtre PVC en double vitrage. merci,,facture_paiement
+T-0018,2026-10-03,email,FR,"Bonjour, Pouvez-vous confirmer la réception de mon virement ? C'est une porte-fenêtre en double vitrage. N° FE-2026-55746. Cordialement",FE-2026-55746,facture_paiement
+T-0019,2026-10-03,telephone,FR,"Le client rappelle : Mon paiement par carte a été refusé, que faire ? Commande FE 2026 14385. À rappeler.",FE-2026-14385,facture_paiement
+T-0020,2026-10-04,telephone,BE,"Appel client : J'attends ma commande depuis 6 semaines, avez-vous une date de livraison ? Je précise que j'ai déjà payé. Commande FE-2026-81066.",FE-2026-81066,suivi_livraison
+T-0021,2026-10-04,telephone,FR,"Appel client : J'ai une fenêtre PVC en trop, est-ce que vous la reprenez ? Commande FE-2026-70853. À rappeler.",FE-2026-70853,retour_remboursement
+T-0022,2026-10-04,email,FR,"Bonjour, Puis-je renvoyer une fenêtre bois qui ne me convient pas ? C'est une fenêtre PVC en double vitrage. N° FE-2026-90335. C'est urgent, merci.",FE-2026-90335,retour_remboursement
+T-0023,2026-10-04,email,FR,"Bonjour à toute l'équipe, Est-il possible de supprimer une porte-fenêtre de ma commande ? N° FE-2026-91937. Merci d'avance",FE-2026-91937,modification_commande
+T-0024,2026-10-05,email,FR,"Madame, Monsieur, Je n'ai toujours pas reçu ma fenêtre PVC, où en est la livraison ? Mon numéro de commande est fe-2026-58571. C'est urgent, merci.",FE-2026-58571,suivi_livraison
+T-0025,2026-10-05,email,FR,"Bonjour, J'attends mon remboursement depuis 5 semaines. C'est une fenêtre PVC en double vitrage. Commande FE 2026 99477. Bien à vous",FE-2026-99477,retour_remboursement
+T-0026,2026-10-05,email,BE,"Madame, Monsieur, Puis-je renvoyer une baie vitrée qui ne me convient pas ? Réf. FE-2026-56934. Merci d'avance",FE-2026-56934,retour_remboursement
+T-0027,2026-10-05,email,BE,"Madame, Monsieur, Quel IBAN utiliser pour payer l'acompte ? Réf. FE-2026-56346. Cordialement",FE-2026-56346,facture_paiement
+T-0028,2026-10-05,email,FR,"Bonjour à toute l'équipe, J'ai été débité deux fois pour la même porte d'entrée. Réf. fe-2026-97650. C'est urgent, merci.",FE-2026-97650,facture_paiement
+T-0029,2026-10-06,chat,BE,"Salut Je n'ai toujours pas reçu ma porte-fenêtre, où en est la livraison ? Au passage, la facture est bien arrivée. Réf. FE-2026-11934. svp",FE-2026-11934,suivi_livraison
+T-0030,2026-10-06,chat,FR,Pouvez-vous me donner le numéro de suivi du transporteur ? N° FE-2026-12260.,FE-2026-12260,suivi_livraison
+T-0031,2026-10-06,email,FR,"Madame, Monsieur, Quelle est la différence entre double vitrage et triple vitrage ? C'est une fenêtre bois en double vitrage. N° fe-2026-19634. C'est urgent, merci.",FE-2026-19634,question_technique_produit
+T-0032,2026-10-06,email,FR,"Madame, Monsieur, Quelle est la valeur Uw de la fenêtre en aluminium ? Mon numéro de commande est FE-2026-82642. C'est urgent, merci.",FE-2026-82642,question_technique_produit
+T-0033,2026-10-06,email,FR,"Bonjour à toute l'équipe, Est-ce qu'un oscillo-battant convient pour une salle de bain ? C'est urgent, merci.",,question_technique_produit
+T-0034,2026-10-06,email,FR,"Bonjour à toute l'équipe, Pouvez-vous remplacer le double vitrage par du triple vitrage avant la production ? Mon numéro de commande est FE-2026-58606. Bien à vous",FE-2026-58606,modification_commande
+T-0035,2026-10-07,email,FR,"Bonjour, J'attends ma commande depuis 2 semaines, avez-vous une date de livraison ? C'est une fenêtre de toit en double vitrage. Mon numéro de commande est FE-2026-54118. Cordialement",FE-2026-54118,suivi_livraison
+T-0036,2026-10-07,email,BE,"Madame, Monsieur, Je n'ai toujours pas reçu ma fenêtre en aluminium, où en est la livraison ? C'est une fenêtre de toit en double vitrage. Mon numéro de commande est FE-2026-97835. Bien à vous",FE-2026-97835,suivi_livraison
+T-0037,2026-10-07,chat,FR,"Hello Le retour a été enlevé à Nantes, quand serai-je remboursé ? Mon numéro de commande est FE-2026-26827. c'est urgent",FE-2026-26827,retour_remboursement
+T-0038,2026-10-07,email,FR,"Bonjour, Je voudrais retourner ma baie vitrée, quelle est la procédure ? Réf. FE 2026 40740. Bien à vous",FE-2026-40740,retour_remboursement
+T-0039,2026-10-07,email,FR,"Madame, Monsieur, Peut-on encore changer la couleur en blanc ? Au passage, la facture est bien arrivée. Commande FE-2026-85513. Merci d'avance",FE-2026-85513,modification_commande
+T-0040,2026-10-07,email,FR,"Bonjour à toute l'équipe, Peut-on encore changer la couleur en chêne doré ? Je précise que j'ai déjà payé. N° FE-2026-86153. Merci d'avance",FE-2026-86153,modification_commande
+T-0041,2026-10-07,chat,FR,Bonjour J'aimerais ajouter une baie vitrée à ma commande. C'est une fenêtre de toit en double vitrage. Mon numéro de commande est FE 2026 62219.,FE-2026-62219,modification_commande
+T-0042,2026-10-07,chat,FR,Salut Merci de corriger la largeur : 100 cm au lieu de 90 cm. Je précise que j'ai déjà payé. N° fe-2026-20911.,FE-2026-20911,modification_commande
+T-0043,2026-10-08,chat,BE,Salut Quelle est la valeur Uw de la baie vitrée ? Le transporteur a été très aimable. merci,,question_technique_produit
+T-0044,2026-10-08,chat,FR,Bonjour Je souhaite être remboursé pour la porte-fenêtre que j'ai renvoyée. Commande FE-2026-31860. svp,FE-2026-31860,retour_remboursement
+T-0045,2026-10-08,telephone,FR,"Le client rappelle : Peut-on encore changer la couleur en blanc ? Au passage, la facture est bien arrivée. Mon numéro de commande est FE-2026-47957. À rappeler.",FE-2026-47957,modification_commande
+T-0046,2026-10-09,email,FR,"Bonjour, Le statut indique « en production », quand partira le camion ? Je peux envoyer des photos. N° FE-2026-80010. C'est urgent, merci.",FE-2026-80010,suivi_livraison
+T-0047,2026-10-09,email,BE,"Madame, Monsieur, J'attends ma commande depuis 5 semaines, avez-vous une date de livraison ? Mon numéro de commande est FE-2026-36318. Merci d'avance",FE-2026-36318,suivi_livraison
+T-0048,2026-10-09,chat,BE,J'ai reçu une fenêtre bois endommagée par le transporteur. N° FE-2026-52284.,FE-2026-52284,colis_endommage
+T-0049,2026-10-09,email,FR,"Bonjour, Je veux annuler et récupérer mon argent. Réf. FE-2026-31119. Cordialement",FE-2026-31119,retour_remboursement
+T-0050,2026-10-09,email,FR,"Madame, Monsieur, Je n'ai pas reçu ma facture, pouvez-vous me l'envoyer ? Je précise que j'ai déjà payé. Mon numéro de commande est fe-2026-81618. C'est urgent, merci.",FE-2026-81618,facture_paiement
+T-0051,2026-10-10,email,FR,"Bonjour à toute l'équipe, Le poseur vient sur le chantier lundi et la porte d'entrée n'est pas encore arrivée. Je peux envoyer des photos. Réf. FE-2026-17026. Cordialement",FE-2026-17026,suivi_livraison
+T-0052,2026-10-10,email,FR,"Madame, Monsieur, La livraison a 5 semaines de retard, que se passe-t-il ? La livraison est prévue à Nantes. Commande fe-2026-89730. Bien à vous",FE-2026-89730,suivi_livraison
+T-0053,2026-10-10,email,FR,"Madame, Monsieur, Je souhaite savoir si ma fenêtre oscillo-battante a bien été expédiée. Commande FE-2026-59060. Bien à vous",FE-2026-59060,suivi_livraison
+T-0054,2026-10-10,email,BE,"Bonjour, Le colis était abîmé et le cadre PVC est rayé, j'ai pris des photos. Je précise que j'ai déjà payé. Bien à vous",,colis_endommage
+T-0055,2026-10-10,chat,FR,"Hello Il faudrait décaler ma commande, le chantier a pris du retard. Mon numéro de commande est FE-2026-82281. merci",FE-2026-82281,modification_commande
+T-0056,2026-10-10,chat,FR,"Je n'ai pas reçu ma facture, pouvez-vous me l'envoyer ? Sinon, je demanderai un remboursement. merci",,facture_paiement
+T-0057,2026-10-10,chat,BE,Hello J'ai été débité deux fois pour la même baie vitrée. Je peux envoyer des photos. N° FE-2026-45527.,FE-2026-45527,facture_paiement
+T-0058,2026-10-11,email,FR,"Bonjour, Le transporteur devait passer à Lyon hier et personne n'est venu. Mon numéro de commande est FE-2026-57819. Bien à vous",FE-2026-57819,suivi_livraison
+T-0059,2026-10-11,email,FR,"Madame, Monsieur, Le transporteur peut-il m'appeler avant de passer à Lille ? Mon numéro de commande est FE-2026-19838. Bien à vous",FE-2026-19838,suivi_livraison
+T-0060,2026-10-11,email,BE,"Bonjour à toute l'équipe, Le poseur vient sur le chantier lundi et la fenêtre bois n'est pas encore arrivée. Commande fe-2026-52568. C'est urgent, merci.",FE-2026-52568,suivi_livraison
+T-0061,2026-10-11,email,FR,"Bonjour à toute l'équipe, Quelle est la différence entre double vitrage et triple vitrage ? Bien à vous",,question_technique_produit
+T-0062,2026-10-11,telephone,FR,Note d'appel : Est-ce qu'un oscillo-battant convient pour une salle de bain ? Le transporteur a été très aimable. Attend un e-mail.,,question_technique_produit
+T-0063,2026-10-11,email,FR,"Bonjour, La palette est tombée du camion, le cadre PVC est endommagé. Bien à vous",,colis_endommage
+T-0064,2026-10-11,email,FR,"Bonjour à toute l'équipe, Ma porte d'entrée est arrivée avec un des deux battants fissuré, j'ai mis une réserve sur le bon de livraison. Le transporteur a été très aimable. Commande FE-2026-95054. C'est urgent, merci.",FE-2026-95054,colis_endommage
+T-0065,2026-10-11,email,BE,"Bonjour à toute l'équipe, Il faudrait décaler ma commande, le chantier a pris du retard. Commande FE-2026-49953. Cordialement",FE-2026-49953,modification_commande
+T-0066,2026-10-12,email,FR,"Madame, Monsieur, Le transporteur peut-il m'appeler avant de passer à Charleroi ? Réf. fe-2026-70515. Cordialement",FE-2026-70515,suivi_livraison
+T-0067,2026-10-12,chat,FR,"Le colis était abîmé et la poignée est rayé, j'ai pris des photos. N° FE 2026 28388. c'est urgent",FE-2026-28388,colis_endommage
+T-0068,2026-10-12,chat,FR,"Je veux passer ma commande en blanc, est-ce trop tard ? N° FE-2026-80685.",FE-2026-80685,modification_commande
+T-0069,2026-10-12,email,FR,"Bonjour à toute l'équipe, Puis-je payer ma porte d'entrée en plusieurs fois ? Le transporteur a été très aimable. Mon numéro de commande est fe-2026-27241. Merci d'avance",FE-2026-27241,facture_paiement
+T-0070,2026-10-13,telephone,FR,Appel client : Quel est le délai de rétractation pour une baie vitrée ? Mon numéro de commande est FE-2026-79603. À rappeler.,FE-2026-79603,retour_remboursement
+T-0071,2026-10-14,email,FR,"Madame, Monsieur, Le statut indique « en production », quand partira le camion ? Je précise que j'ai déjà payé. Mon numéro de commande est FE-2026-54942. Cordialement",FE-2026-54942,suivi_livraison
+T-0072,2026-10-14,chat,FR,"En déballant la porte d'entrée, j'ai vu que le vitrage est endommagé.",,colis_endommage
+T-0073,2026-10-14,telephone,FR,Le client rappelle : Qui paie les frais de retour si je renvoie la fenêtre en aluminium ? Le transporteur a été très aimable. N° fe-2026-23621. Attend un e-mail.,FE-2026-23621,retour_remboursement
+T-0074,2026-10-14,email,FR,"Bonjour à toute l'équipe, J'ai une porte-fenêtre en trop, est-ce que vous la reprenez ? Au passage, la facture est bien arrivée. N° FE-2026-55069. Bien à vous",FE-2026-55069,retour_remboursement
+T-0075,2026-10-14,email,FR,"Bonjour, Il faudrait décaler ma commande, le chantier a pris du retard. Au passage, la facture est bien arrivée. Réf. FE 2026 44787. C'est urgent, merci.",FE-2026-44787,modification_commande
+T-0076,2026-10-15,email,FR,"Madame, Monsieur, La livraison a 3 semaines de retard, que se passe-t-il ? Le transporteur a été très aimable. Mon numéro de commande est FE-2026-71694. Bien à vous",FE-2026-71694,suivi_livraison
+T-0077,2026-10-15,chat,BE,Bonjour Le transporteur devait passer à Metz hier et personne n'est venu. Mon numéro de commande est fe-2026-22217. c'est urgent,FE-2026-22217,suivi_livraison
+T-0078,2026-10-15,chat,FR,Hello Qui paie les frais de retour si je renvoie la baie vitrée ? Les dimensions sont 100 x 115 cm. Commande fe-2026-31706. svp,FE-2026-31706,retour_remboursement
+T-0079,2026-10-15,email,BE,"Bonjour à toute l'équipe, J'ai été débité deux fois pour la même fenêtre oscillo-battante. Commande fe-2026-60662. Cordialement",FE-2026-60662,facture_paiement
+T-0080,2026-10-16,chat,FR,"Bonjour Je n'ai toujours pas reçu ma fenêtre oscillo-battante, où en est la livraison ? Au passage, la facture est bien arrivée. N° FE-2026-46048.",FE-2026-46048,suivi_livraison
+T-0081,2026-10-16,email,FR,"Madame, Monsieur, Le statut indique « en production », quand partira le camion ? Sinon, je demanderai un remboursement. Commande fe-2026-47450. C'est urgent, merci.",FE-2026-47450,suivi_livraison
+T-0082,2026-10-16,email,BE,"Bonjour, Quand ma fenêtre en aluminium sera-t-elle livrée à Namur ? N° fe-2026-22739. Bien à vous",FE-2026-22739,suivi_livraison
+T-0083,2026-10-16,email,FR,"Madame, Monsieur, Est-ce qu'un oscillo-battant convient pour une salle de bain ? Le transporteur a été très aimable. Commande fe-2026-69930. Merci d'avance",FE-2026-69930,question_technique_produit
+T-0084,2026-10-16,telephone,FR,Appel client : J'ai reçu une baie vitrée endommagée par le transporteur. N° FE-2026-28327. Attend un e-mail.,FE-2026-28327,colis_endommage
+T-0085,2026-10-16,telephone,BE,Le client rappelle : Je souhaite être remboursé pour la fenêtre en aluminium que j'ai renvoyée. N° FE-2026-51053.,FE-2026-51053,retour_remboursement
+T-0086,2026-10-16,email,BE,"Bonjour, J'aimerais ajouter une baie vitrée à ma commande. Bien à vous",,modification_commande
+T-0087,2026-10-17,email,BE,"Madame, Monsieur, Quand ma fenêtre en aluminium sera-t-elle livrée à Nantes ? Mon numéro de commande est FE-2026-80644. C'est urgent, merci.",FE-2026-80644,suivi_livraison
+T-0088,2026-10-17,email,BE,"Bonjour, Le coffre de volet roulant est-il compatible avec une baie vitrée ? Merci d'avance",,question_technique_produit
+T-0089,2026-10-17,email,BE,"Bonjour, Faut-il du PVC ou de l'aluminium pour une bonne isolation ? Sinon, je demanderai un remboursement. Bien à vous",,question_technique_produit
+T-0090,2026-10-17,email,BE,"Madame, Monsieur, Le coffre de volet roulant est-il compatible avec une fenêtre en aluminium ? Le transporteur a été très aimable. Cordialement",,question_technique_produit
+T-0091,2026-10-17,email,BE,"Madame, Monsieur, Merci de corriger la largeur : 140 cm au lieu de 90 cm. Les dimensions sont 100 x 95 cm. N° FE-2026-27659. Bien à vous",FE-2026-27659,modification_commande
+T-0092,2026-10-17,telephone,BE,Note d'appel : Il y a une erreur de TVA sur la facture. Le transporteur a été très aimable. Mon numéro de commande est FE 2026 90863.,FE-2026-90863,facture_paiement
+T-0093,2026-10-18,email,FR,"Bonjour à toute l'équipe, J'attends ma commande depuis 6 semaines, avez-vous une date de livraison ? Réf. FE-2026-95256. C'est urgent, merci.",FE-2026-95256,suivi_livraison
+T-0094,2026-10-18,telephone,FR,Le client rappelle : La fenêtre en aluminium existe-t-elle en 120 x 95 cm ? À rappeler.,,question_technique_produit
+T-0095,2026-10-18,email,BE,"Madame, Monsieur, Quelle est la différence entre double vitrage et triple vitrage ? Sinon, je demanderai un remboursement. Merci d'avance",,question_technique_produit
+T-0096,2026-10-18,telephone,BE,Note d'appel : Faut-il du PVC ou de l'aluminium pour une bonne isolation ? Commande fe-2026-93115.,FE-2026-93115,question_technique_produit
+T-0097,2026-10-18,chat,FR,"Hello La palette est tombée du camion, un des deux battants est endommagé. N° FE 2026 54077.",FE-2026-54077,colis_endommage
+T-0098,2026-10-19,chat,FR,Je souhaite savoir si ma porte d'entrée a bien été expédiée.,,suivi_livraison
+T-0099,2026-10-19,email,BE,"Bonjour, Pouvez-vous me donner le numéro de suivi du transporteur ? Je précise que j'ai déjà payé. N° FE-2026-20114. Merci d'avance",FE-2026-20114,suivi_livraison
+T-0100,2026-10-19,email,BE,"Madame, Monsieur, La palette est tombée du camion, la poignée est endommagé. Mon numéro de commande est fe-2026-93648. Bien à vous",FE-2026-93648,colis_endommage
+T-0101,2026-10-19,chat,FR,Bonjour Il y a une erreur de TVA sur la facture. Le transporteur a été très aimable. Réf. FE 2026 18509. svp,FE-2026-18509,facture_paiement
+T-0102,2026-10-19,email,FR,"Bonjour, Pouvez-vous confirmer la réception de mon virement ? C'est une fenêtre PVC en double vitrage. Bien à vous",,facture_paiement
+T-0103,2026-10-20,email,BE,"Madame, Monsieur, Le poseur vient sur le chantier lundi et la baie vitrée n'est pas encore arrivée. Sinon, je demanderai un remboursement. Cordialement",,suivi_livraison
+T-0104,2026-10-20,telephone,BE,Appel client : Quand ma porte d'entrée sera-t-elle livrée à Namur ? N° FE-2026-36794.,FE-2026-36794,suivi_livraison
+T-0105,2026-10-20,email,FR,"Bonjour à toute l'équipe, Quelle est la valeur Uw de la fenêtre bois ? Au passage, la facture est bien arrivée. Merci d'avance",,question_technique_produit
+T-0106,2026-10-20,email,FR,"Madame, Monsieur, En déballant la fenêtre oscillo-battante, j'ai vu que le cadre PVC est endommagé. Commande FE 2026 49722. Merci d'avance",FE-2026-49722,colis_endommage
+T-0107,2026-10-20,chat,BE,"Hello J'ai une baie vitrée en trop, est-ce que vous la reprenez ? Je précise que j'ai déjà payé. Réf. FE 2026 77147. c'est urgent",FE-2026-77147,retour_remboursement
+T-0108,2026-10-21,email,FR,"Bonjour à toute l'équipe, Quand ma porte-fenêtre sera-t-elle livrée à Nantes ? Mon numéro de commande est FE-2026-35242. Bien à vous",FE-2026-35242,suivi_livraison
+T-0109,2026-10-21,telephone,FR,Note d'appel : Le poseur vient sur le chantier lundi et la fenêtre PVC n'est pas encore arrivée. Le transporteur a été très aimable. Réf. FE-2026-59808. Attend un e-mail.,FE-2026-59808,suivi_livraison
+T-0110,2026-10-21,email,BE,"Madame, Monsieur, Le coffre de volet roulant est-il compatible avec une fenêtre de toit ? N° FE-2026-28830. Merci d'avance",FE-2026-28830,question_technique_produit
+T-0111,2026-10-21,email,FR,"Bonjour, Puis-je renvoyer une fenêtre bois qui ne me convient pas ? Sinon, je demanderai un remboursement. Mon numéro de commande est FE 2026 33176. Bien à vous",FE-2026-33176,retour_remboursement
+T-0112,2026-10-21,email,FR,"Bonjour, Il me faut une facture au nom de mon entreprise à Charleroi. Je précise que j'ai déjà payé. Réf. FE 2026 24022. Merci d'avance",FE-2026-24022,facture_paiement
+T-0113,2026-10-22,telephone,BE,Appel client : Le transporteur peut-il m'appeler avant de passer à Nantes ? C'est une baie vitrée en double vitrage. N° FE 2026 39041.,FE-2026-39041,suivi_livraison
+T-0114,2026-10-22,chat,FR,Faut-il du PVC ou de l'aluminium pour une bonne isolation ? svp,,question_technique_produit
+T-0115,2026-10-22,email,BE,"Madame, Monsieur, Le colis était abîmé et le vitrage est rayé, j'ai pris des photos. Réf. FE-2026-27103. C'est urgent, merci.",FE-2026-27103,colis_endommage
+T-0116,2026-10-22,telephone,FR,Note d'appel : Je souhaite changer le sens d'ouverture de la porte d'entrée commandée. N° FE-2026-31233. Attend un e-mail.,FE-2026-31233,modification_commande
+T-0117,2026-10-22,chat,FR,"Est-il possible de supprimer une fenêtre en aluminium de ma commande ? Au passage, la facture est bien arrivée. c'est urgent",,modification_commande
+T-0118,2026-10-23,email,FR,"Madame, Monsieur, Est-ce qu'un oscillo-battant convient pour une salle de bain ? Merci d'avance",,question_technique_produit
+T-0119,2026-10-23,email,BE,"Bonjour à toute l'équipe, Comment choisir le sens d'ouverture d'une porte d'entrée ? Le transporteur a été très aimable. Cordialement",,question_technique_produit
+T-0120,2026-10-23,chat,FR,Hello Est-il possible de supprimer une baie vitrée de ma commande ? Le transporteur a été très aimable. Réf. FE 2026 86406. c'est urgent,FE-2026-86406,modification_commande
+T-0121,2026-10-24,email,FR,"Madame, Monsieur, Quelle est la valeur Uw de la fenêtre oscillo-battante ? C'est urgent, merci.",,question_technique_produit
+T-0122,2026-10-24,telephone,FR,Appel client : La fenêtre de toit existe-t-elle en 80 x 135 cm ? Les dimensions sont 100 x 115 cm. Commande fe-2026-60709. Attend un e-mail.,FE-2026-60709,question_technique_produit
+T-0123,2026-10-24,telephone,FR,Le client rappelle : Quel est le délai de rétractation pour une fenêtre bois ? Mon numéro de commande est FE 2026 53393. À rappeler.,FE-2026-53393,retour_remboursement
+T-0124,2026-10-24,email,FR,"Madame, Monsieur, J'ai payé par virement mais la commande est toujours en attente de paiement. N° FE-2026-41148. Cordialement",FE-2026-41148,facture_paiement
+T-0125,2026-10-25,chat,FR,"Bonjour À la livraison, la poignée était cassé. Commande FE-2026-40008. merci",FE-2026-40008,colis_endommage
+T-0126,2026-10-25,email,FR,"Bonjour, La palette est tombée du camion, le dormant est endommagé. Mon numéro de commande est FE 2026 52153. Merci d'avance",FE-2026-52153,colis_endommage
+T-0127,2026-10-25,email,BE,"Madame, Monsieur, Qui paie les frais de retour si je renvoie la fenêtre PVC ? Je peux envoyer des photos. Réf. FE-2026-14897. C'est urgent, merci.",FE-2026-14897,retour_remboursement
+T-0128,2026-10-25,telephone,FR,"Le client rappelle : Je voudrais retourner ma fenêtre PVC, quelle est la procédure ? Mon numéro de commande est FE-2026-13312.",FE-2026-13312,retour_remboursement
+T-0129,2026-10-25,chat,FR,"Hello La fenêtre PVC ne correspond pas à mes attentes, je veux la rendre. La livraison est prévue à Lyon. Mon numéro de commande est FE-2026-24860. svp",FE-2026-24860,retour_remboursement
+T-0130,2026-10-25,chat,FR,Bonjour Je veux annuler et récupérer mon argent. Commande FE-2026-12213.,FE-2026-12213,retour_remboursement
+T-0131,2026-10-25,email,BE,"Bonjour, Je me suis trompé dans les dimensions, il faut 120 x 135 cm. N° FE-2026-94671. Merci d'avance",FE-2026-94671,modification_commande
+T-0132,2026-10-25,chat,FR,Le montant de la facture ne correspond pas au devis. Commande FE-2026-48207. merci,FE-2026-48207,facture_paiement
+T-0133,2026-10-26,email,FR,"Bonjour à toute l'équipe, Le transporteur devait passer à Nantes hier et personne n'est venu. C'est une fenêtre de toit en double vitrage. Commande FE-2026-96159. Bien à vous",FE-2026-96159,suivi_livraison
+T-0134,2026-10-26,telephone,BE,Le client rappelle : J'ai reçu une fenêtre de toit endommagée par le transporteur. Le transporteur a été très aimable. À rappeler.,,colis_endommage
+T-0135,2026-10-26,email,FR,"Bonjour à toute l'équipe, L'emballage était déchiré et la vitre est brisée, comment faire une réclamation ? Commande FE-2026-56627. C'est urgent, merci.",FE-2026-56627,colis_endommage
+T-0136,2026-10-26,email,FR,"Madame, Monsieur, Il y a un choc sur le profilé et le vitrage ne ferme plus depuis le transport. N° FE 2026 16505. Merci d'avance",FE-2026-16505,colis_endommage
+T-0137,2026-10-27,email,FR,"Bonjour, Le transporteur peut-il m'appeler avant de passer à Lyon ? Mon numéro de commande est FE-2026-79621. C'est urgent, merci.",FE-2026-79621,suivi_livraison
+T-0138,2026-10-27,email,FR,"Bonjour à toute l'équipe, La porte d'entrée existe-t-elle en 140 x 115 cm ? Merci d'avance",,question_technique_produit
+T-0139,2026-10-27,email,BE,"Bonjour à toute l'équipe, L'emballage était déchiré et la vitre est brisée, comment faire une réclamation ? Cordialement",,colis_endommage
+T-0140,2026-10-27,email,FR,"Madame, Monsieur, Je voudrais modifier l'adresse de livraison, le chantier est à Lille. Sinon, je demanderai un remboursement. Commande FE-2026-54815. Merci d'avance",FE-2026-54815,modification_commande
+T-0141,2026-10-27,chat,BE,"Hello Je voudrais modifier l'adresse de livraison, le chantier est à Bruxelles. Mon numéro de commande est FE-2026-83156. c'est urgent",FE-2026-83156,modification_commande
+T-0142,2026-10-28,telephone,FR,Note d'appel : Le poseur vient sur le chantier lundi et la fenêtre de toit n'est pas encore arrivée. Mon numéro de commande est fe-2026-29410. À rappeler.,FE-2026-29410,suivi_livraison
+T-0143,2026-10-28,telephone,BE,Appel client : Je n'ai pas noté de réserve sur le bon de livraison mais le cadre PVC est cassé. Réf. FE 2026 14062.,FE-2026-14062,colis_endommage
+T-0144,2026-10-29,email,BE,"Madame, Monsieur, Le statut indique « en production », quand partira le camion ? Le transporteur a été très aimable. Mon numéro de commande est FE-2026-68115. Merci d'avance",FE-2026-68115,suivi_livraison
+T-0145,2026-10-29,email,FR,"Bonjour, Pouvez-vous me donner le numéro de suivi du transporteur ? Mon numéro de commande est FE-2026-89570. C'est urgent, merci.",FE-2026-89570,suivi_livraison
+T-0146,2026-10-29,chat,FR,Bonjour Comment faire la prise de mesures pour une fenêtre PVC en rénovation ? Le transporteur a été très aimable. Commande fe-2026-71487. svp,FE-2026-71487,question_technique_produit
+T-0147,2026-10-29,email,FR,"Bonjour à toute l'équipe, Quelle est la différence entre double vitrage et triple vitrage ? Merci d'avance",,question_technique_produit
+T-0148,2026-10-29,email,FR,"Bonjour à toute l'équipe, Comment faire la prise de mesures pour une fenêtre de toit en rénovation ? Mon numéro de commande est FE-2026-19720. Merci d'avance",FE-2026-19720,question_technique_produit
+T-0149,2026-10-29,telephone,FR,"Le client rappelle : Comment choisir le sens d'ouverture d'une porte-fenêtre ? Sinon, je demanderai un remboursement. N° FE-2026-53193. Attend un e-mail.",FE-2026-53193,question_technique_produit
+T-0150,2026-10-29,email,FR,"Madame, Monsieur, Quel vitrage choisir contre le bruit de la rue ? Merci d'avance",,question_technique_produit
+T-0151,2026-10-29,email,FR,"Madame, Monsieur, J'attends mon remboursement depuis 4 semaines. Réf. fe-2026-63907. C'est urgent, merci.",FE-2026-63907,retour_remboursement
+T-0152,2026-10-29,telephone,FR,Note d'appel : Quel est le délai de rétractation pour une fenêtre PVC ? Réf. FE 2026 75333.,FE-2026-75333,retour_remboursement
+T-0153,2026-10-29,email,BE,"Bonjour, Pouvez-vous remplacer le double vitrage par du triple vitrage avant la production ? La livraison est prévue à Lille. C'est urgent, merci.",,modification_commande
+T-0154,2026-10-30,chat,FR,"Bonjour Le statut indique « en production », quand partira le camion ? Au passage, la facture est bien arrivée. Mon numéro de commande est FE 2026 88104. svp",FE-2026-88104,suivi_livraison
+T-0155,2026-10-30,chat,BE,Bonjour Je souhaite savoir si ma fenêtre oscillo-battante a bien été expédiée. Je peux envoyer des photos. Commande fe-2026-63883. merci,FE-2026-63883,suivi_livraison
+T-0156,2026-10-30,chat,FR,Hello Je souhaite savoir si ma porte-fenêtre a bien été expédiée. C'est une fenêtre en aluminium en double vitrage. Commande FE-2026-38569. merci,FE-2026-38569,suivi_livraison
+T-0157,2026-10-30,telephone,BE,"Le client rappelle : La fenêtre de toit ne correspond pas à mes attentes, je veux la rendre. Sinon, je demanderai un remboursement. Mon numéro de commande est FE 2026 48119. À rappeler.",FE-2026-48119,retour_remboursement
+T-0158,2026-10-31,email,BE,"Bonjour à toute l'équipe, Le transporteur devait passer à Lyon hier et personne n'est venu. Mon numéro de commande est FE-2026-77000. Merci d'avance",FE-2026-77000,suivi_livraison
+T-0159,2026-10-31,telephone,FR,Le client rappelle : Pouvez-vous me donner le numéro de suivi du transporteur ? Commande FE-2026-40647. À rappeler.,FE-2026-40647,suivi_livraison
+T-0160,2026-10-31,chat,FR,Le coffre de volet roulant est-il compatible avec une fenêtre PVC ? N° FE-2026-88372.,FE-2026-88372,question_technique_produit
+T-0161,2026-10-31,chat,FR,Hello Il y a un choc sur le profilé et le cadre PVC ne ferme plus depuis le transport. N° FE-2026-82179. c'est urgent,FE-2026-82179,colis_endommage
+T-0162,2026-10-31,chat,FR,Salut Puis-je renvoyer une fenêtre de toit qui ne me convient pas ? N° FE-2026-80736.,FE-2026-80736,retour_remboursement
+T-0163,2026-11-01,telephone,FR,Note d'appel : Quel type de pose conseillez-vous pour une porte d'entrée : applique ou tunnel ? Le transporteur a été très aimable. Réf. fe-2026-34486. Attend un e-mail.,FE-2026-34486,question_technique_produit
+T-0164,2026-11-01,email,FR,"Bonjour, Comment faire la prise de mesures pour une fenêtre en aluminium en rénovation ? La livraison est prévue à Nantes. N° FE-2026-45180. Bien à vous",FE-2026-45180,question_technique_produit
+T-0165,2026-11-01,chat,FR,Bonjour J'ai reçu une baie vitrée endommagée par le transporteur. N° FE 2026 68176. merci,FE-2026-68176,colis_endommage
+T-0166,2026-11-01,email,FR,"Madame, Monsieur, Il y a un choc sur le profilé et le dormant ne ferme plus depuis le transport. Commande FE-2026-37767. C'est urgent, merci.",FE-2026-37767,colis_endommage
+T-0167,2026-11-01,chat,FR,"Salut En déballant la fenêtre bois, j'ai vu que un des deux battants est endommagé. Sinon, je demanderai un remboursement. Commande FE-2026-41370.",FE-2026-41370,colis_endommage
+T-0168,2026-11-01,chat,FR,Hello Il y a un choc sur le profilé et le coffre de volet roulant ne ferme plus depuis le transport. Mon numéro de commande est FE-2026-20101. merci,FE-2026-20101,colis_endommage
+T-0169,2026-11-01,email,FR,"Bonjour à toute l'équipe, Je n'ai pas noté de réserve sur le bon de livraison mais le cadre PVC est cassé. Commande FE-2026-61773. Merci d'avance",FE-2026-61773,colis_endommage
+T-0170,2026-11-01,chat,BE,"Hello Je voudrais retourner ma fenêtre en aluminium, quelle est la procédure ? N° FE 2026 95904.",FE-2026-95904,retour_remboursement
+T-0171,2026-11-01,email,FR,"Bonjour, Pouvez-vous confirmer la réception de mon virement ? Au passage, la facture est bien arrivée. N° FE-2026-53721. Merci d'avance",FE-2026-53721,facture_paiement
+T-0172,2026-11-01,chat,FR,Salut Il me faut une facture au nom de mon entreprise à Liège. Mon numéro de commande est FE-2026-92818. c'est urgent,FE-2026-92818,facture_paiement
+T-0173,2026-11-02,telephone,FR,"Le client rappelle : La livraison a 6 semaines de retard, que se passe-t-il ? Commande FE-2026-19287. À rappeler.",FE-2026-19287,suivi_livraison
+T-0174,2026-11-02,chat,BE,Salut Pouvez-vous me donner le numéro de suivi du transporteur ? N° FE 2026 88561. svp,FE-2026-88561,suivi_livraison
+T-0175,2026-11-02,email,FR,"Bonjour à toute l'équipe, Quel vitrage choisir contre le bruit de la rue ? Réf. FE-2026-60639. Merci d'avance",FE-2026-60639,question_technique_produit
+T-0176,2026-11-02,email,FR,"Bonjour, Faut-il du PVC ou de l'aluminium pour une bonne isolation ? Merci d'avance",,question_technique_produit
+T-0177,2026-11-02,chat,BE,Hello Je n'ai pas noté de réserve sur le bon de livraison mais le coffre de volet roulant est cassé. Commande FE-2026-62802. c'est urgent,FE-2026-62802,colis_endommage
+T-0178,2026-11-02,telephone,FR,Note d'appel : Merci de corriger la largeur : 120 cm au lieu de 90 cm. N° FE-2026-85399. Attend un e-mail.,FE-2026-85399,modification_commande
+T-0179,2026-11-03,email,FR,"Madame, Monsieur, Le transporteur devait passer à Namur hier et personne n'est venu. N° FE-2026-84085. Bien à vous",FE-2026-84085,suivi_livraison
+T-0180,2026-11-03,email,FR,"Bonjour, Le transporteur peut-il m'appeler avant de passer à Namur ? Au passage, la facture est bien arrivée. N° FE-2026-65176. C'est urgent, merci.",FE-2026-65176,suivi_livraison
+T-0181,2026-11-03,email,FR,"Bonjour, Quel type de pose conseillez-vous pour une fenêtre PVC : applique ou tunnel ? Cordialement",,question_technique_produit
+T-0182,2026-11-03,email,FR,"Bonjour, Le coffre de volet roulant est-il compatible avec une fenêtre PVC ? Les dimensions sont 80 x 215 cm. Cordialement",,question_technique_produit
+T-0183,2026-11-03,email,FR,"Bonjour à toute l'équipe, Je souhaite changer le sens d'ouverture de la porte-fenêtre commandée. C'est une fenêtre en aluminium en double vitrage. Commande FE-2026-76918. Bien à vous",FE-2026-76918,modification_commande
+T-0184,2026-11-03,email,BE,"Madame, Monsieur, Je me suis trompé dans les dimensions, il faut 100 x 215 cm. Réf. fe-2026-17097. Cordialement",FE-2026-17097,modification_commande
+T-0185,2026-11-04,telephone,FR,Note d'appel : Comment choisir le sens d'ouverture d'une porte d'entrée ? C'est une porte d'entrée en double vitrage.,,question_technique_produit
+T-0186,2026-11-04,email,BE,"Bonjour à toute l'équipe, Ma fenêtre PVC est arrivée avec le cadre PVC fissuré, j'ai mis une réserve sur le bon de livraison. Commande FE-2026-44934. Bien à vous",FE-2026-44934,colis_endommage
+T-0187,2026-11-04,chat,BE,"Je me suis trompé dans les dimensions, il faut 140 x 115 cm. c'est urgent",,modification_commande
+T-0188,2026-11-04,chat,FR,Salut J'ai payé par virement mais la commande est toujours en attente de paiement. Je précise que j'ai déjà payé. Mon numéro de commande est fe-2026-67041. merci,FE-2026-67041,facture_paiement
+T-0189,2026-11-05,email,FR,"Madame, Monsieur, Quand ma fenêtre en aluminium sera-t-elle livrée à Charleroi ? N° FE-2026-79616. Merci d'avance",FE-2026-79616,suivi_livraison
+T-0190,2026-11-05,email,BE,"Madame, Monsieur, Quand ma fenêtre bois sera-t-elle livrée à Nantes ? Je peux envoyer des photos. Réf. FE 2026 53573. Cordialement",FE-2026-53573,suivi_livraison
+T-0191,2026-11-05,chat,BE,Bonjour Quelle est la différence entre double vitrage et triple vitrage ? La livraison est prévue à Lille.,,question_technique_produit
+T-0192,2026-11-05,email,FR,"Madame, Monsieur, À la livraison, le dormant était cassé. Au passage, la facture est bien arrivée. Commande FE-2026-39820. C'est urgent, merci.",FE-2026-39820,colis_endommage
+T-0193,2026-11-05,email,FR,"Bonjour à toute l'équipe, Qui paie les frais de retour si je renvoie la fenêtre oscillo-battante ? La livraison est prévue à Bruxelles. Commande FE-2026-48270. C'est urgent, merci.",FE-2026-48270,retour_remboursement
+T-0194,2026-11-05,chat,BE,"Je veux passer ma commande en chêne doré, est-ce trop tard ? N° FE-2026-19965. svp",FE-2026-19965,modification_commande
+T-0195,2026-11-05,telephone,BE,Note d'appel : J'aimerais ajouter une fenêtre de toit à ma commande.,,modification_commande
+T-0196,2026-11-06,telephone,FR,"Note d'appel : J'attends ma commande depuis 2 semaines, avez-vous une date de livraison ? Réf. FE-2026-46512. À rappeler.",FE-2026-46512,suivi_livraison
+T-0197,2026-11-06,email,FR,"Bonjour, La fenêtre en aluminium existe-t-elle en 120 x 135 cm ? Sinon, je demanderai un remboursement. C'est urgent, merci.",,question_technique_produit
+T-0198,2026-11-06,chat,FR,"J'aimerais ajouter une porte-fenêtre à ma commande. Sinon, je demanderai un remboursement. N° FE-2026-50193. c'est urgent",FE-2026-50193,modification_commande
+T-0199,2026-11-07,email,FR,"Bonjour, Le poseur vient sur le chantier lundi et la fenêtre de toit n'est pas encore arrivée. Je précise que j'ai déjà payé. Réf. FE 2026 37152. Cordialement",FE-2026-37152,suivi_livraison
+T-0200,2026-11-07,email,FR,"Bonjour à toute l'équipe, Quelle est la valeur Uw de la fenêtre PVC ? N° FE 2026 64596. Merci d'avance",FE-2026-64596,question_technique_produit
+T-0201,2026-11-07,telephone,FR,Le client rappelle : Est-ce qu'un oscillo-battant convient pour une salle de bain ? N° FE-2026-37152.,FE-2026-37152,question_technique_produit
+T-0202,2026-11-07,email,BE,"Bonjour, La fenêtre PVC existe-t-elle en 140 x 135 cm ? Sinon, je demanderai un remboursement. C'est urgent, merci.",,question_technique_produit
+T-0203,2026-11-07,telephone,FR,"Le client rappelle : J'attends mon remboursement depuis 6 semaines. Au passage, la facture est bien arrivée. Mon numéro de commande est FE-2026-93151. À rappeler.",FE-2026-93151,retour_remboursement
+T-0204,2026-11-07,email,FR,"Madame, Monsieur, Je veux annuler et récupérer mon argent. N° FE 2026 98098. Merci d'avance",FE-2026-98098,retour_remboursement
+T-0205,2026-11-08,email,FR,"Bonjour à toute l'équipe, Quelle est la valeur Uw de la fenêtre bois ? Cordialement",,question_technique_produit
+T-0206,2026-11-08,telephone,BE,Note d'appel : Quel IBAN utiliser pour payer l'acompte ? Mon numéro de commande est FE-2026-15482.,FE-2026-15482,facture_paiement
+T-0207,2026-11-09,email,BE,"Bonjour, Pouvez-vous me donner le numéro de suivi du transporteur ? Au passage, la facture est bien arrivée. Commande FE-2026-72277. C'est urgent, merci.",FE-2026-72277,suivi_livraison
+T-0208,2026-11-09,telephone,FR,"Le client rappelle : La livraison a 2 semaines de retard, que se passe-t-il ? C'est une fenêtre PVC en double vitrage. Réf. FE-2026-93269. Attend un e-mail.",FE-2026-93269,suivi_livraison
+T-0209,2026-11-09,email,FR,"Madame, Monsieur, Je souhaite savoir si ma fenêtre bois a bien été expédiée. Commande FE-2026-21835. C'est urgent, merci.",FE-2026-21835,suivi_livraison
+T-0210,2026-11-09,chat,FR,Comment choisir le sens d'ouverture d'une porte-fenêtre ? Commande FE 2026 10205. c'est urgent,FE-2026-10205,question_technique_produit
+T-0211,2026-11-09,chat,FR,Salut Je veux annuler et récupérer mon argent. La livraison est prévue à Nantes. N° FE-2026-45386. svp,FE-2026-45386,retour_remboursement
+T-0212,2026-11-09,email,BE,"Bonjour à toute l'équipe, Je souhaite être remboursé pour la baie vitrée que j'ai renvoyée. Les dimensions sont 140 x 115 cm. Mon numéro de commande est FE-2026-23432. Merci d'avance",FE-2026-23432,retour_remboursement
+T-0213,2026-11-09,email,BE,"Bonjour à toute l'équipe, Il y a une erreur de TVA sur la facture. N° FE-2026-98866. Merci d'avance",FE-2026-98866,facture_paiement
+T-0214,2026-11-09,chat,BE,Salut Le montant de la facture ne correspond pas au devis. Je précise que j'ai déjà payé. Réf. FE-2026-84569. merci,FE-2026-84569,facture_paiement
+T-0215,2026-11-11,chat,BE,Hello La fenêtre en aluminium existe-t-elle en 80 x 115 cm ? merci,,question_technique_produit
+T-0216,2026-11-11,email,BE,"Bonjour à toute l'équipe, Comment choisir le sens d'ouverture d'une fenêtre PVC ? Je précise que j'ai déjà payé. C'est urgent, merci.",,question_technique_produit
+T-0217,2026-11-11,chat,BE,Bonjour Quel type de pose conseillez-vous pour une fenêtre PVC : applique ou tunnel ? Commande FE-2026-66873. svp,FE-2026-66873,question_technique_produit
+T-0218,2026-11-11,telephone,BE,"Appel client : Le double vitrage est fêlé dans un angle, il faut un remplacement. Le transporteur a été très aimable. Réf. FE-2026-85766.",FE-2026-85766,colis_endommage
+T-0219,2026-11-12,email,FR,"Bonjour, Le transporteur devait passer à Metz hier et personne n'est venu. C'est une fenêtre PVC en double vitrage. Mon numéro de commande est FE 2026 89997. C'est urgent, merci.",FE-2026-89997,suivi_livraison
+T-0220,2026-11-12,chat,BE,Bonjour Le transporteur devait passer à Namur hier et personne n'est venu. N° FE-2026-26750. svp,FE-2026-26750,suivi_livraison
+T-0221,2026-11-12,telephone,FR,Note d'appel : Quelle est la différence entre double vitrage et triple vitrage ? Je peux envoyer des photos. Attend un e-mail.,,question_technique_produit
+T-0222,2026-11-13,email,BE,"Bonjour à toute l'équipe, Je n'ai toujours pas reçu ma porte-fenêtre, où en est la livraison ? Commande FE-2026-42850. Bien à vous",FE-2026-42850,suivi_livraison
+T-0223,2026-11-13,telephone,BE,Appel client : Quel vitrage choisir contre le bruit de la rue ? Je précise que j'ai déjà payé. N° FE-2026-89635. Attend un e-mail.,FE-2026-89635,question_technique_produit
+T-0224,2026-11-13,chat,FR,Salut Quel est le délai de rétractation pour une fenêtre bois ? Je peux envoyer des photos. Réf. FE-2026-90482. c'est urgent,FE-2026-90482,retour_remboursement
+T-0225,2026-11-13,chat,FR,"Bonjour Je voudrais modifier l'adresse de livraison, le chantier est à Bruxelles. Au passage, la facture est bien arrivée.",,modification_commande
+T-0226,2026-11-13,email,BE,"Bonjour, Il me faut une facture au nom de mon entreprise à Metz. Le transporteur a été très aimable. N° FE-2026-80956. Bien à vous",FE-2026-80956,facture_paiement
+T-0227,2026-11-15,email,FR,"Bonjour à toute l'équipe, Quand ma fenêtre PVC sera-t-elle livrée à Liège ? Mon numéro de commande est FE 2026 81200. Bien à vous",FE-2026-81200,suivi_livraison
+T-0228,2026-11-15,email,FR,"Bonjour à toute l'équipe, Je n'ai toujours pas reçu ma porte-fenêtre, où en est la livraison ? C'est une fenêtre en aluminium en double vitrage. Commande FE-2026-55015. C'est urgent, merci.",FE-2026-55015,suivi_livraison
+T-0229,2026-11-15,email,FR,"Madame, Monsieur, Ma fenêtre oscillo-battante est arrivée avec le dormant fissuré, j'ai mis une réserve sur le bon de livraison. Le transporteur a été très aimable. Commande fe-2026-10583. Bien à vous",FE-2026-10583,colis_endommage
+T-0230,2026-11-16,email,BE,"Madame, Monsieur, Je souhaite savoir si ma fenêtre oscillo-battante a bien été expédiée. Mon numéro de commande est FE 2026 55309. Bien à vous",FE-2026-55309,suivi_livraison
+T-0231,2026-11-16,email,FR,"Bonjour à toute l'équipe, Quel vitrage choisir contre le bruit de la rue ? C'est urgent, merci.",,question_technique_produit
+T-0232,2026-11-16,chat,FR,"Salut Le colis était abîmé et le dormant est rayé, j'ai pris des photos. N° FE 2026 56030.",FE-2026-56030,colis_endommage
+T-0233,2026-11-16,chat,FR,"En déballant la fenêtre PVC, j'ai vu que le cadre PVC est endommagé. Le transporteur a été très aimable. Réf. FE-2026-33292. svp",FE-2026-33292,colis_endommage
+T-0234,2026-11-16,email,FR,"Madame, Monsieur, Est-il possible de supprimer une fenêtre oscillo-battante de ma commande ? Commande fe-2026-26389. Cordialement",FE-2026-26389,modification_commande
+T-0235,2026-11-17,email,FR,"Madame, Monsieur, Je souhaite savoir si ma fenêtre PVC a bien été expédiée. Je précise que j'ai déjà payé. Commande fe-2026-66626. C'est urgent, merci.",FE-2026-66626,suivi_livraison
+T-0236,2026-11-17,telephone,BE,Le client rappelle : Pouvez-vous remplacer le double vitrage par du triple vitrage avant la production ? Commande FE-2026-15529. À rappeler.,FE-2026-15529,modification_commande
+T-0237,2026-11-18,chat,FR,"Hello J'attends ma commande depuis 5 semaines, avez-vous une date de livraison ? Mon numéro de commande est FE-2026-67939.",FE-2026-67939,suivi_livraison
+T-0238,2026-11-18,email,FR,"Bonjour, Quel vitrage choisir contre le bruit de la rue ? N° FE-2026-34101. Merci d'avance",FE-2026-34101,question_technique_produit
+T-0239,2026-11-18,telephone,FR,Note d'appel : Merci de corriger la largeur : 80 cm au lieu de 90 cm. La livraison est prévue à Bruxelles. Commande FE-2026-41886. Attend un e-mail.,FE-2026-41886,modification_commande
+T-0240,2026-11-18,email,FR,"Bonjour à toute l'équipe, Je veux passer ma commande en blanc, est-ce trop tard ? Sinon, je demanderai un remboursement. Mon numéro de commande est FE-2026-27088. Bien à vous",FE-2026-27088,modification_commande
+T-0241,2026-11-19,email,BE,"Madame, Monsieur, Ma fenêtre oscillo-battante est arrivée avec le dormant fissuré, j'ai mis une réserve sur le bon de livraison. Mon numéro de commande est FE-2026-47002. C'est urgent, merci.",FE-2026-47002,colis_endommage
+T-0242,2026-11-19,email,BE,"Bonjour à toute l'équipe, À la livraison, le cadre PVC était cassé. Au passage, la facture est bien arrivée. Merci d'avance",,colis_endommage
+T-0243,2026-11-19,email,BE,"Bonjour, Pouvez-vous remplacer le double vitrage par du triple vitrage avant la production ? N° FE-2026-73896. C'est urgent, merci.",FE-2026-73896,modification_commande
+T-0244,2026-11-20,email,BE,"Madame, Monsieur, Je n'ai pas noté de réserve sur le bon de livraison mais la poignée est cassé. Commande FE-2026-77793. Bien à vous",FE-2026-77793,colis_endommage
+T-0245,2026-11-20,email,FR,"Bonjour, L'emballage était déchiré et la vitre est brisée, comment faire une réclamation ? N° FE-2026-43640. Cordialement",FE-2026-43640,colis_endommage
+T-0246,2026-11-20,chat,FR,Bonjour Je souhaite changer le sens d'ouverture de la fenêtre en aluminium commandée. Mon numéro de commande est FE-2026-31936. c'est urgent,FE-2026-31936,modification_commande
+T-0247,2026-11-20,email,FR,"Madame, Monsieur, Mon paiement par carte a été refusé, que faire ? Commande FE-2026-36305. Cordialement",FE-2026-36305,facture_paiement
+T-0248,2026-11-21,telephone,FR,Note d'appel : Le transporteur peut-il m'appeler avant de passer à Namur ? À rappeler.,,suivi_livraison
+T-0249,2026-11-21,chat,BE,"La livraison a 3 semaines de retard, que se passe-t-il ? C'est une porte d'entrée en double vitrage. N° FE 2026 96662. c'est urgent",FE-2026-96662,suivi_livraison
+T-0250,2026-11-21,chat,FR,"Le statut indique « en production », quand partira le camion ? N° fe-2026-97562.",FE-2026-97562,suivi_livraison
+T-0251,2026-11-21,email,FR,"Bonjour, Comment choisir le sens d'ouverture d'une fenêtre en aluminium ? Le transporteur a été très aimable. Merci d'avance",,question_technique_produit
+T-0252,2026-11-21,telephone,FR,Note d'appel : Il y a un choc sur le profilé et un des deux battants ne ferme plus depuis le transport. Je peux envoyer des photos. Réf. FE-2026-88792. Attend un e-mail.,FE-2026-88792,colis_endommage
+T-0253,2026-11-21,telephone,FR,Note d'appel : Peut-on encore changer la couleur en chêne doré ? C'est une fenêtre oscillo-battante en double vitrage. Mon numéro de commande est FE-2026-71349.,FE-2026-71349,modification_commande
+T-0254,2026-11-21,email,FR,"Bonjour, Puis-je payer ma baie vitrée en plusieurs fois ? Commande FE-2026-83454. Cordialement",FE-2026-83454,facture_paiement
+T-0255,2026-11-21,email,FR,"Madame, Monsieur, Pouvez-vous confirmer la réception de mon virement ? N° fe-2026-97932. Merci d'avance",FE-2026-97932,facture_paiement
+T-0256,2026-11-22,telephone,FR,Note d'appel : Pouvez-vous me donner le numéro de suivi du transporteur ? Mon numéro de commande est fe-2026-40021. Attend un e-mail.,FE-2026-40021,suivi_livraison
+T-0257,2026-11-22,email,FR,"Madame, Monsieur, À la livraison, un des deux battants était cassé. Les dimensions sont 100 x 215 cm. N° FE-2026-32613. Merci d'avance",FE-2026-32613,colis_endommage
+T-0258,2026-11-22,chat,BE,"Bonjour En déballant la fenêtre bois, j'ai vu que le dormant est endommagé. N° FE-2026-81186.",FE-2026-81186,colis_endommage
+T-0259,2026-11-22,telephone,FR,"Note d'appel : Le double vitrage est fêlé dans un angle, il faut un remplacement. La livraison est prévue à Metz. Commande fe-2026-99037.",FE-2026-99037,colis_endommage
+T-0260,2026-11-22,email,FR,"Bonjour à toute l'équipe, Le colis était abîmé et la poignée est rayé, j'ai pris des photos. C'est une fenêtre bois en double vitrage. Commande FE 2026 36465. Cordialement",FE-2026-36465,colis_endommage
+T-0261,2026-11-22,chat,FR,"Le retour a été enlevé à Nantes, quand serai-je remboursé ? Les dimensions sont 80 x 95 cm. N° FE 2026 61788. merci",FE-2026-61788,retour_remboursement
+T-0262,2026-11-22,email,BE,"Bonjour, Il faudrait décaler ma commande, le chantier a pris du retard. Sinon, je demanderai un remboursement. N° FE 2026 78592. C'est urgent, merci.",FE-2026-78592,modification_commande
+T-0263,2026-11-23,email,FR,"Bonjour à toute l'équipe, Comment faire la prise de mesures pour une fenêtre de toit en rénovation ? Mon numéro de commande est FE-2026-84683. C'est urgent, merci.",FE-2026-84683,question_technique_produit
+T-0264,2026-11-23,email,FR,"Bonjour, Le double vitrage est fêlé dans un angle, il faut un remplacement. Commande FE-2026-36309. Merci d'avance",FE-2026-36309,colis_endommage
+T-0265,2026-11-23,email,FR,"Bonjour, J'attends mon remboursement depuis 2 semaines. Mon numéro de commande est FE 2026 20744. Cordialement",FE-2026-20744,retour_remboursement
+T-0266,2026-11-23,email,FR,"Bonjour à toute l'équipe, Puis-je payer ma fenêtre bois en plusieurs fois ? Le transporteur a été très aimable. Commande FE 2026 85260. Merci d'avance",FE-2026-85260,facture_paiement
+T-0267,2026-11-24,telephone,BE,Note d'appel : Le transporteur devait passer à Lille hier et personne n'est venu. N° FE-2026-62089.,FE-2026-62089,suivi_livraison
+T-0268,2026-11-24,email,FR,"Bonjour à toute l'équipe, Je voudrais modifier l'adresse de livraison, le chantier est à Liège. Mon numéro de commande est fe-2026-44249. Bien à vous",FE-2026-44249,modification_commande
+T-0269,2026-11-24,chat,FR,Hello Quel IBAN utiliser pour payer l'acompte ? N° FE 2026 26718.,FE-2026-26718,facture_paiement
+T-0270,2026-11-25,email,FR,"Bonjour, Quel type de pose conseillez-vous pour une porte-fenêtre : applique ou tunnel ? N° FE-2026-60351. Cordialement",FE-2026-60351,question_technique_produit
+T-0271,2026-11-25,email,BE,"Bonjour, L'emballage était déchiré et la vitre est brisée, comment faire une réclamation ? La livraison est prévue à Namur. Réf. FE-2026-67549. Bien à vous",FE-2026-67549,colis_endommage
+T-0272,2026-11-25,chat,FR,Hello J'ai reçu une fenêtre en aluminium endommagée par le transporteur. Je précise que j'ai déjà payé. Réf. fe-2026-47498.,FE-2026-47498,colis_endommage
+T-0273,2026-11-25,email,FR,"Bonjour à toute l'équipe, Je n'ai pas noté de réserve sur le bon de livraison mais la poignée est cassé. Je précise que j'ai déjà payé. Commande FE-2026-33276. C'est urgent, merci.",FE-2026-33276,colis_endommage
+T-0274,2026-11-25,email,FR,"Bonjour, Le retour a été enlevé à Metz, quand serai-je remboursé ? N° FE-2026-71789. Cordialement",FE-2026-71789,retour_remboursement
+T-0275,2026-11-26,email,FR,"Madame, Monsieur, Le coffre de volet roulant est-il compatible avec une fenêtre en aluminium ? Au passage, la facture est bien arrivée. C'est urgent, merci.",,question_technique_produit
+T-0276,2026-11-26,chat,FR,Hello Quel vitrage choisir contre le bruit de la rue ? Commande FE-2026-47941.,FE-2026-47941,question_technique_produit
+T-0277,2026-11-26,chat,FR,Hello Je souhaite être remboursé pour la fenêtre oscillo-battante que j'ai renvoyée. Les dimensions sont 120 x 135 cm. Réf. FE 2026 96194. c'est urgent,FE-2026-96194,retour_remboursement
+T-0278,2026-11-26,email,FR,"Bonjour, Je souhaite changer le sens d'ouverture de la porte d'entrée commandée. Les dimensions sont 80 x 135 cm. N° FE 2026 58114. Cordialement",FE-2026-58114,modification_commande
+T-0279,2026-11-27,chat,BE,Hello Quand ma fenêtre bois sera-t-elle livrée à Liège ? Réf. FE-2026-71474. merci,FE-2026-71474,suivi_livraison
+T-0280,2026-11-27,telephone,FR,Le client rappelle : Comment faire la prise de mesures pour une porte-fenêtre en rénovation ? Je peux envoyer des photos. N° fe-2026-81781.,FE-2026-81781,question_technique_produit
+T-0281,2026-11-27,chat,FR,"Hello Je voudrais retourner ma fenêtre oscillo-battante, quelle est la procédure ? N° FE-2026-56861. c'est urgent",FE-2026-56861,retour_remboursement
+T-0282,2026-11-27,email,BE,"Bonjour à toute l'équipe, Je n'ai pas reçu ma facture, pouvez-vous me l'envoyer ? Je précise que j'ai déjà payé. Réf. FE 2026 69772. C'est urgent, merci.",FE-2026-69772,facture_paiement
+T-0283,2026-11-28,email,FR,"Madame, Monsieur, Le poseur vient sur le chantier lundi et la fenêtre bois n'est pas encore arrivée. Le transporteur a été très aimable. Mon numéro de commande est fe-2026-79514. Bien à vous",FE-2026-79514,suivi_livraison
+T-0284,2026-11-28,email,FR,"Madame, Monsieur, Je n'ai toujours pas reçu ma fenêtre oscillo-battante, où en est la livraison ? Bien à vous",,suivi_livraison
+T-0285,2026-11-28,telephone,FR,"Le client rappelle : Le statut indique « en production », quand partira le camion ? Commande fe-2026-78937. Attend un e-mail.",FE-2026-78937,suivi_livraison
+T-0286,2026-11-28,email,FR,"Bonjour, J'attends ma commande depuis 4 semaines, avez-vous une date de livraison ? Réf. FE-2026-96057. C'est urgent, merci.",FE-2026-96057,suivi_livraison
+T-0287,2026-11-28,email,FR,"Bonjour, Le double vitrage est fêlé dans un angle, il faut un remplacement. Sinon, je demanderai un remboursement. Commande FE-2026-77017. Merci d'avance",FE-2026-77017,colis_endommage
+T-0288,2026-11-28,chat,FR,"Salut Mon paiement par carte a été refusé, que faire ? Réf. fe-2026-32398. svp",FE-2026-32398,facture_paiement
+T-0289,2026-11-29,chat,FR,Salut Le transporteur peut-il m'appeler avant de passer à Namur ? Les dimensions sont 100 x 95 cm. Mon numéro de commande est FE-2026-37760. merci,FE-2026-37760,suivi_livraison
+T-0290,2026-11-29,email,FR,"Madame, Monsieur, Faut-il du PVC ou de l'aluminium pour une bonne isolation ? Commande FE-2026-20363. Merci d'avance",FE-2026-20363,question_technique_produit
+T-0291,2026-11-29,chat,FR,"Hello Je n'ai pas reçu ma facture, pouvez-vous me l'envoyer ? La livraison est prévue à Liège. N° FE-2026-91396. merci",FE-2026-91396,facture_paiement
+T-0292,2026-11-29,email,FR,"Madame, Monsieur, Le montant de la facture ne correspond pas au devis. Réf. fe-2026-11967. C'est urgent, merci.",FE-2026-11967,facture_paiement
+T-0293,2026-11-30,chat,FR,"Salut J'attends ma commande depuis 4 semaines, avez-vous une date de livraison ? Réf. FE 2026 97153. c'est urgent",FE-2026-97153,suivi_livraison
+T-0294,2026-11-30,email,FR,"Bonjour à toute l'équipe, La livraison a 2 semaines de retard, que se passe-t-il ? Mon numéro de commande est FE-2026-16826. C'est urgent, merci.",FE-2026-16826,suivi_livraison
+T-0295,2026-11-30,chat,BE,"Bonjour Je n'ai toujours pas reçu ma porte d'entrée, où en est la livraison ? Commande FE-2026-97207.",FE-2026-97207,suivi_livraison
+T-0296,2026-11-30,telephone,BE,Appel client : Comment faire la prise de mesures pour une fenêtre PVC en rénovation ? Je peux envoyer des photos. N° fe-2026-85047. Attend un e-mail.,FE-2026-85047,question_technique_produit
+T-0297,2026-11-30,email,FR,"Bonjour à toute l'équipe, Est-ce qu'un oscillo-battant convient pour une salle de bain ? Réf. fe-2026-82970. C'est urgent, merci.",FE-2026-82970,question_technique_produit
+T-0298,2026-11-30,email,BE,"Bonjour à toute l'équipe, L'emballage était déchiré et la vitre est brisée, comment faire une réclamation ? Merci d'avance",,colis_endommage
+T-0299,2026-11-30,telephone,FR,"Note d'appel : À la livraison, le cadre PVC était cassé. N° FE-2026-83807. À rappeler.",FE-2026-83807,colis_endommage
+T-0300,2026-11-30,chat,FR,"Bonjour La baie vitrée ne correspond pas à mes attentes, je veux la rendre. Mon numéro de commande est FE-2026-69796. merci",FE-2026-69796,retour_remboursement
