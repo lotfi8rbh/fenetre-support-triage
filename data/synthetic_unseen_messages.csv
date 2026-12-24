@@ -1,0 +1,37 @@
+texte,categorie_vraie
+"Bonjour, ça fait un moment que j'ai commandé et je n'ai aucune nouvelle, vous livrez quand ?",suivi_livraison
+"Est-ce que le camion passe bien demain matin ? Je dois poser un jour de congé.",suivi_livraison
+"Mon colis est bloqué au dépôt depuis lundi, pouvez-vous vérifier ?",suivi_livraison
+"Le lien de tracking ne marche pas.",suivi_livraison
+"On m'avait promis une livraison mi-novembre, nous sommes en décembre.",suivi_livraison
+"Je serai absent jeudi, le chauffeur peut-il laisser les fenêtres chez le voisin ?",suivi_livraison
+"La vitre est arrivée en mille morceaux !",colis_endommage
+"Il y a une grosse fissure sur le carreau, le livreur est déjà reparti.",colis_endommage
+"Le cadre est tordu, impossible de poser la fenêtre dans cet état.",colis_endommage
+"Carton éventré à la réception, et un coin du châssis est enfoncé.",colis_endommage
+"J'ai constaté des rayures profondes sur le PVC après avoir enlevé le film.",colis_endommage
+"La poignée est cassée, pouvez-vous m'en envoyer une autre ?",colis_endommage
+"Je change d'avis, comment vous rendre la marchandise ?",retour_remboursement
+"Toujours pas de virement de votre part pour l'article que je vous ai renvoyé.",retour_remboursement
+"Je veux me rétracter, la commande date d'hier.",retour_remboursement
+"Le produit ne me plaît pas, reprenez-le et rendez-moi mon argent.",retour_remboursement
+"Faut-il garder l'emballage d'origine pour un renvoi ?",retour_remboursement
+"Quand vais-je toucher mon remboursement ?",retour_remboursement
+"C'est quoi le Uw exactement et quelle valeur faut-il viser ?",question_technique_produit
+"Le triple vitrage vaut-il le coup dans le sud de la France ?",question_technique_produit
+"Je mesure le trou dans le mur ou l'ancien cadre ?",question_technique_produit
+"Vos fenêtres sont-elles adaptées à une maison passive ?",question_technique_produit
+"J'ai de la buée à l'intérieur le matin, est-ce normal ?",question_technique_produit
+"Tirant gauche ou tirant droit, comment savoir ?",question_technique_produit
+"J'ai mis 120 au lieu de 102 en largeur, pouvez-vous rectifier avant fabrication ?",modification_commande
+"Finalement je préfère du gris plutôt que du blanc, c'est encore possible ?",modification_commande
+"Nous avons déménagé, voici la nouvelle adresse pour l'envoi.",modification_commande
+"Pouvez-vous rajouter une poignée à clé sur les deux fenêtres commandées ?",modification_commande
+"Je veux retirer une des trois fenêtres de mon panier déjà validé.",modification_commande
+"Mettez plutôt l'ouverture à gauche, j'ai fait une erreur en commandant.",modification_commande
+"Mon comptable réclame le justificatif d'achat.",facture_paiement
+"La carte bancaire ne passe pas sur votre site.",facture_paiement
+"Vous m'avez prélevé 200 euros de trop.",facture_paiement
+"Acceptez-vous PayPal ou Bancontact ?",facture_paiement
+"Le numéro de TVA de ma société manque sur le document.",facture_paiement
+"J'ai fait le virement vendredi, l'avez-vous reçu ?",facture_paiement
